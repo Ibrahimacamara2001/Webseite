@@ -1,0 +1,212 @@
+body {
+    background-color: #181818 !important;
+    color: #ece0e0;
+    background-image:url(C:\WS2425\bachelorarbeit-webseite-1\public\Background.png) ;
+    background-size: cover;
+    background-position: center; /* Standard-Schriftfarbe */
+  }
+
+
+  /* Navbar*/
+  .navbar .nav-link {
+    color: #18b2b2 !important; 
+  }
+  /* Hover-Farbe */
+  .navbar .nav-link:hover {
+    color: #18b2b2 !important; 
+  }
+  /* Aktiver Link */
+  .navbar .nav-link.active {
+    color: #05b8f4 !important;
+    font-weight: bold;
+  }
+  /* Brand Farbe */
+  .navbar-brand {
+    color: #18b2b2 !important;
+  }
+  /* Brand Hover */
+  .navbar-brand:hover {
+    color: red !important;
+  } 
+  .navbar-toggler {
+    background: #18b2b2 !important;
+  } 
+/*überschriften*/
+  h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: #18b2b2 !important;
+  font-weight: 600;
+}
+/*About*/
+.about-page {
+  background: transparent;
+  color: #e9f7fb;
+}
+  .about-card{
+    background-color: transparent !important;
+    color:#ece0e0 !important;
+    border: 1px solid transparent!important;
+  }
+
+  .home-subtitle {
+  font-size: 1.2rem;
+  color: #c8d8e0;
+   margin-bottom: 3rem !important; /* Abstand nach unten vergrößert */
+  
+}
+
+  /*button*/
+  .glow-btn {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.glow-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(23, 162, 184, 0.7); /* Türkis Glow */
+}
+.glow-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: skewX(-20deg);
+}
+.glow-btn:hover::after {
+  animation: slide-glow 0.5s forwards;
+}
+@keyframes slide-glow {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+/* Contact page */
+.contact-page {
+  min-height: 100vh;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  padding: 80px 0;
+}
+.contact-card {
+  background: transparent;
+  color:white;
+  border-radius: 16px;
+  padding: 40px 30px;
+  border: 1px solid rgba(22, 224, 196, 0.25);
+}
+.contact-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #e9f7fb;
+}
+.contact-subtitle {
+  color: #a7b3c0;
+  font-size: 0.95rem;
+}
+/* Inputs */
+.contact-input,
+.contact-textarea {
+  background-color: #050608;
+  border-color: #1f2a33;
+  color: #657174;
+}
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: #5f6b76;
+}
+.contact-input:focus,
+.contact-textarea:focus {
+  background-color: #050608;
+  border-color: #16e0c4;
+  box-shadow: 0 0 0 0.2rem rgba(22, 224, 196, 0.25);
+}
+/* Button Contacts*/
+.btn-contact {
+  background: linear-gradient(135deg, #16e0c4, #17a2b8);
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 2.5rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.btn-contact:hover,
+.btn-contact:focus {
+  background: linear-gradient(135deg, #13c0aa, #138496);
+  transform: translateY(-1px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.7);
+}
+
+/* Alerts */
+.contact-alert {
+  background-color: #041316;
+  border: 1px solid #16e0c4;
+  color: #c7f7f0;
+}
+.contact-alert-error {
+  background-color: #190b0b;
+  border: 1px solid #ff4d4f;
+  color: #ffd5d5;
+}
+
+
+/*portfolio*/
+.portfolio-page {
+  background: transparent;
+  color: #e9f7fb;
+}
+.portfolio-page .card,
+.portfolio-page .card .card-body {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+}
+.portfolio-title,
+.card-title {
+  color: #16e0c4;
+}
+.portfolio-carousel {
+ background: transparent;
+}
+.portfolio-carousel-img {
+  padding: 15px;
+  background: #0b0d11;
+  border-radius: 16px;
+  object-fit: contain;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%) drop-shadow(0 0 6px #16e0c4);
+}
+.carousel-indicators [data-bs-target] {
+  background-color: rgba(22, 224, 196, 0.4);
+}
+.carousel-indicators .active {
+  background-color: #16e0c4;
+}
+.portfolio-card-item img {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card-item:hover img {
+  transform: scale(1.05);
+}
+
+.portfolio-card-item h5 {
+  color: #16e0c4;
+}
+.portfolio-card-item p {
+  color: #b4c4cc;
+}
+.carousel-caption {
+  background:transparent;
+  border-radius: 12px;
+  padding: 12px 18px;
+  backdrop-filter: blur(4px);
+}
+.carousel-caption p {
+  margin: 0;
+}
